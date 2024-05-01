@@ -4,4 +4,4 @@ Indexing to classic indices will be removed in a future version. To continue usi
 
 Migrating to Datastreams involves deleting and recreating the integration.
 
-See the [readme](https://github.com/legrego/homeassistant-elasticsearch) for new fields that are available now that we have migrated to datastreams.
+See the [documentation](https://legrego.github.io/homeassistant-elasticsearch/) for new fields that are available now that we have migrated to datastreams.
